@@ -1,0 +1,7 @@
+<resources>
+    <!-- Compose draws the real theme; this only avoids a white flash in dark mode. -->
+    <style name="Theme.Frostgate" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

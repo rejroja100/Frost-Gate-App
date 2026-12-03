@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Frostgate</string>
+    <string name="channel_name">Freeze status</string>
+    <string name="freeze_active_hint">Frozen apps are offline. Tap to manage.</string>
+    <string name="release_all">Release all</string>
+    <plurals name="frozen_count">
+        <item quantity="one">%d app frozen</item>
+        <item quantity="other">%d apps frozen</item>
+    </plurals>
+</resources>
